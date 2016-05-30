@@ -1,4 +1,4 @@
 ##JobStuffs 🔥 Wiki
-*Data Sources
-*Visualization Tools
-*Procedure
+* Data Sources
+* Visualization Tools
+* Procedure
